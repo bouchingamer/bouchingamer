@@ -23,3 +23,14 @@ Happen
 To
 Those
 Orphans
+Information under here
+
+Pronouns: She/They
+Favorite Game: Minecraft, FNaF
+How to reach me: Discord(notbouchh)
+I own studios like, Worthless Studio!
+The reason you have no skill
+I use powertoys aswell
+my A & O are swapped
+i'm autistic
+swear to god if you talk to me i will cry on the inside
