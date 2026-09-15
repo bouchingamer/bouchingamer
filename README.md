@@ -6,9 +6,14 @@
 Here are some ideas to get you started:
 
 - 📫 How to reach me: Discord(notbouchh)
-- 😄 Pronouns: She/Her
+- 😄 Pronouns: She/They
 -->
-I'm a kid just making things RIGHT. 
+A ShitPost, also known as not touching grass
+yeah uh i code
+i break the script
+i cry
+i re-try
+repeat
 The
 Third
 Worst
