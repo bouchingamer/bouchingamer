@@ -25,7 +25,6 @@ Those
 Orphans
 Information under here
 
-Pronouns: She/Her
 Favorite Game: Minecraft, FNaF
 How to reach me: Discord(notbouchh)
 I own studios like, Worthless Studio!
