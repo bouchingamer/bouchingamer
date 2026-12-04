@@ -31,5 +31,3 @@ I own studios like, Worthless Studio!
 The reason you have no skill
 I use powertoys aswell
 my A & O are swapped
-i'm autistic
-swear to god if you talk to me i will cry on the inside
